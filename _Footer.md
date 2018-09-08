@@ -1,0 +1,1 @@
+This page is part of the FOOS distribution. It can be freely copied and distributed but without WARRANTY
